@@ -10,6 +10,8 @@
 - **[프롬프트_모음.md 내려받기](https://github.com/selfishclub/hospital-core-skill/raw/main/%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8_%EB%AA%A8%EC%9D%8C.md)**: 오늘 강의 프롬프트를 순서대로 모았어요
 - **[운영PRD_스킬.md 내려받기](https://github.com/selfishclub/hospital-core-skill/raw/main/%EC%9A%B4%EC%98%81PRD_%EC%8A%A4%ED%82%AC.md)**: PART 3 과제용이에요. 예약 · 문의 정리 도구의 V1 · V2 기획서를 인터뷰로 만들어요
 
+프롬프트를 복사 버튼으로 바로 쓰려면 **[오늘 실습 자료 페이지](https://claude.ai/artifact/4sqMi4ERQsiwCbjdKbiarx)**를 여세요.
+
 링크를 누르면 바로 내려받아져요. 화면에 글자로 열리면 `⌘ + S`(윈도우는 `Ctrl + S`)로 저장하세요.
 
 | 파일 | 쓰는 곳 |
